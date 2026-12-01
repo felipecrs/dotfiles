@@ -1,0 +1,18 @@
+[tools]
+node = "lts"
+npm = "latest"
+yarn = "latest"
+pnpm = "latest"
+devcontainer-cli = "latest"
+# for mise completions
+usage = "latest"
+{{- if not .is_devcontainer }}
+claude = "latest"
+opencode = "latest"
+"github:aovestdipaperino/tokensave" = "latest"
+go = "latest"
+golangci-lint = "latest"
+rust = "latest"
+tilt = "latest"
+vcluster = "latest"
+{{- end }}
