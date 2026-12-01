@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+
+# {{ template "scripts-library" }}
+# {{ template "mise-library" }}
+
+# The following line is for ShellCheck to correctly identify the above include
+true || source ../.chezmoitemplates/scripts-library
+true || source ../.chezmoitemplates/mise-library
+
+# Runs again whenever the mise config changes: {{ include "dot_config/mise/conf.d/dotfiles.toml" | sha256sum }}
+
+log_task "Creating mise shims"
+c mise reshim

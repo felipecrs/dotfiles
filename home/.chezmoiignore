@@ -1,6 +1,6 @@
 {{ if .is_devcontainer -}}
 .local/bin/code
-.volta/bin
+.config/mise
 
 .chezmoiscripts/*
 !.chezmoiscripts/*-initialize-zsh.sh

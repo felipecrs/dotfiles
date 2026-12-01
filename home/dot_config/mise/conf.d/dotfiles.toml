@@ -1,0 +1,16 @@
+# Each tool installs the first time one of its commands runs. Tools added with
+# `mise use --global` go to ../config.toml, which overrides this file.
+[tools]
+node = { version = "lts", lazy = true }
+npm = { version = "latest", lazy = true }
+yarn = { version = "latest", lazy = true }
+pnpm = { version = "latest", lazy = true }
+devcontainer-cli = { version = "latest", lazy = true }
+claude = { version = "latest", lazy = true }
+opencode = { version = "latest", lazy = true }
+"github:aovestdipaperino/tokensave" = { version = "latest", lazy = true, lazy_bins = ["tokensave"] }
+go = { version = "latest", lazy = true }
+golangci-lint = { version = "latest", lazy = true }
+rust = { version = "latest", lazy = true }
+tilt = { version = "latest", lazy = true }
+vcluster = { version = "latest", lazy = true }
