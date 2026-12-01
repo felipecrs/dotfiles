@@ -1,5 +1,6 @@
 {{ if .is_devcontainer -}}
 .local/bin/code
+.config/mise
 
 .chezmoiscripts/*
 !.chezmoiscripts/*-initialize-zsh.sh

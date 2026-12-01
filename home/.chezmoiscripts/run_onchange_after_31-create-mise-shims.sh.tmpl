@@ -7,7 +7,7 @@
 true || source ../.chezmoitemplates/scripts-library
 true || source ../.chezmoitemplates/mise-library
 
-# Runs again whenever the mise config changes: {{ include "dot_config/mise/config.toml.tmpl" | sha256sum }}
+# Runs again whenever the mise config changes: {{ include "dot_config/mise/conf.d/dotfiles.toml" | sha256sum }}
 
-log_task "Installing mise tools"
-c mise install
+log_task "Creating mise shims"
+c mise reshim

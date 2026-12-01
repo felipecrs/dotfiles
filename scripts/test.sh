@@ -145,6 +145,11 @@ source ~/.profile
 set -xeu
 
 chezmoi data
+
+# node is a lazy mise tool, so this checks that its shim installs it on first use
+if [[ -d ~/.local/share/mise/shims ]]; then
+  node --version
+fi
 EOF
 }
 

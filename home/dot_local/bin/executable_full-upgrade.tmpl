@@ -144,7 +144,7 @@ fi
 
 if mise --version &>/dev/null; then
   log_task "Updating mise tools"
-  c mise upgrade
+  c mise --cd "${HOME}" upgrade
 elif npm --version &>/dev/null; then
   log_task "Updating npm packages"
   c npm update --global
