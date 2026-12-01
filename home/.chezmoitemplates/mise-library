@@ -1,3 +1,4 @@
 # shellcheck shell=bash
 
-ensure_path_entry "${HOME}/.local/share/mise/shims"
+# mise itself is installed to ~/.local/bin by .chezmoiexternal.yaml
+ensure_path_entry "${HOME}/.local/bin" "${HOME}/.local/share/mise/shims"
