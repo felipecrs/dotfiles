@@ -138,7 +138,8 @@ fi
 
 export DOTFILES_TEST=true
 
-~/.dotfiles/install.sh
+# Without </dev/null, install.sh reads the rest of this script from stdin and it never runs
+~/.dotfiles/install.sh </dev/null
 
 set +xeu
 source ~/.profile
