@@ -78,6 +78,13 @@
 {{- if $interactive -}}
 {{-   writeToStdout "\n💡 Tip: you can always make chezmoi ask this again by running `chezmoi init` without `--force`.\n" -}}
 {{- end -}}
+{{- /* This overrides the aarch64 variable for uname -m on Multipass running on Apple Silicon */ -}}
+{{- /* Some software do not publish for aarch64, which is the same as arm64 */ -}}
+{{- $uname_arch := output "uname" "-m" | trim -}}
+{{- if eq $uname_arch "aarch64" -}}
+{{-   $uname_arch = "arm64" -}}
+{{- end -}}
+
 
 {{- /* This retains the value passed with --source on chezmoi init, which is used in the ../install.sh script */ -}}
 sourceDir: "{{ .chezmoi.workingTree }}"
@@ -111,4 +118,4 @@ data:
 
   editor: "code --wait"
 
-  uname_arch: "{{ output "uname" "-m" | trim }}"
+  uname_arch: "{{ uname_arch }}"
